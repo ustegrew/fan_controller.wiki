@@ -1,8 +1,10 @@
-# Fan controller
+# Introduction
 
-## Introduction
+The house I live in has got a well used laundry with an attached drying room. The drying room has got wires strapped across where people can hang their washed items and leave them to dry. This means, water from the clothes evaporates into the air which brings a lot of humidity. If the conditions are right the water in the air will condense, most notably on the walls. This encourages mould to grow. I wouldn't hang my clothes into a mouldy cellar.
 
-The room is used for drying washed laundry. Naturally, this brings a lot of humidity. Water can lead to problems, most notably, condensation on the walls. This encourages mould to grow. That's why humid air must be removed and replaced with dry air. There's already a manually controlled fan in the laundry. Whoever hangs laundry can switch it on if the humidity is high (A hygrometer is provided for that). The person must also remember to switch the fan off after an hour or so, otherwise the unit keeps running which wastes electricity and makes noise. The room has heating as well which should be turned off when the fan runs, and back on when the fan is off. Various other complications around the existing system mean that people either don't switch the fan on or keep forgetting to switch it off or run it with the heating wide open (blowing money out the window). It makes sense to provide an automatic solution which
+As with any problem, there are two ways to deal with the mould. The first way is to attack whenever it's there. This means regular cleaning, spraying with chemicals and so on. The other way is to prevent mould from growing in the first place. This project is about the second way - ensuring that the air in the room is always dry enough so that water stays in the air and won't become a home for the mould. The simplest way to get there is to put in a ventilator which expels the moist air so that dryer air from outside replaces it. The management already provided a manually controlled fan and a hygrometer in the laundry. In theory, whoever hangs laundry can switch it on if the humidity is high. The person must then remember to switch the fan off after an hour or so, otherwise the unit keeps running which wastes electricity and makes noise. The room has heating as well which should be turned off when the fan runs, and back on when the fan is off. Various other complications around the existing system mean that the theory remains just that. People either don't switch the fan on or keep forgetting to switch it off or run it with the heating wide open (blowing money out the window). 
+
+This is where automation comes very handy. This project provides an automatic solution which
 
   * Monitors humidity conditions,
   * Switches the fan on when it it comes close to condensation conditions,
@@ -22,5 +24,4 @@ To achieve efficient air flow one would need a fan with an airflow of double the
 For the new setup it is planned to replace the existing ventilator with a newer one. The ventilator will pull the air out of the room and push it outside. Below the ventilator will be an air inlet which brings fresh outside air via a long pipe to the opposite side of the room. Thus there should be a constant air flow through the entire room as long as the ventilator is running. The room has a door, leading to a room with low humidity. Since that door is at the opposite side as well there's a good chance the system will work, whether the door is closed or open.
 
 ![Air flow](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/02/room_planned.png)
-
 
