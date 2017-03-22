@@ -2,6 +2,9 @@
 
 The ventilator system comprises a ventilator, a remote controllable heating radiator valve, several sensors and a controller to coordinate all the activities.
 
+![Block diagram](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/00_readme/img/block-diagram.png)
+
+
 ## Ventilator
 
 The laundry room has an area of 19 m<sup>2</sup>, and a volume of about 49 m<sup>3</sup>.
