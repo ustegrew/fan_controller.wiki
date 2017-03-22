@@ -24,3 +24,8 @@ In this project we want to run the fan for a continouus period of fifteen minute
 With respect to the air flow direction, we don't want the room's humid air to enter into other areas in the building. Therefore the ventilator will pull the air out of the room, not push it into the room. Below the ventilator will be an air inlet which brings fresh outside air via a long pipe to the opposite side of the room. Thus there should be a constant air flow through the entire room as long as the ventilator is running. The room has a door, leading to a room with low humidity. Since that door is at the opposite side as well there's a good chance the system will work, whether the door is closed or open.
 
 ![Air flow](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/02/room_planned.png)
+
+
+## Controller
+
+The system is designed for minimal user interaction and should "just work". We will provide a few buttons and displays on the controller's box, but otherwise it will be a self contained system doing it's work in the background. 
