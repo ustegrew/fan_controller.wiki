@@ -13,15 +13,14 @@ This is where automation comes very handy. This project provides an automatic so
 ![Current room](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/00/room_current.png)
 
 
-## Air flow requirements
+## Air flow
 
 The laundry room has an area of 19 m<sup>2</sup>, and a volume of about 49 m<sup>3</sup>.
 
 ![Room](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/01/environment_room.png)
 
-To achieve efficient air flow one would need a fan with an airflow of double the room's volume per hour. Therefore, the ventilator should provide an air throughput of at least 100 m<sup>3</sup> per hour. Standard ventilators for bathrooms should provide this volume.
+In this project we want to run the fan for a continouus period of fifteen minutes at a time. To achieve efficient air flow we need a fan with an airflow of four times the room's volume per hour. Therefore, the ventilator should provide an air throughput of at least 200 m<sup>3</sup> per hour. To be sure we add a headroom of ten percent. Therefore we need a ventilator that can push at least 220 m<sup>3</sup> of air per hour. For the new setup it is planned to replace the existing ventilator with a newer one, and Ventilators like that are available on the market. 
 
-For the new setup it is planned to replace the existing ventilator with a newer one. The ventilator will pull the air out of the room and push it outside. Below the ventilator will be an air inlet which brings fresh outside air via a long pipe to the opposite side of the room. Thus there should be a constant air flow through the entire room as long as the ventilator is running. The room has a door, leading to a room with low humidity. Since that door is at the opposite side as well there's a good chance the system will work, whether the door is closed or open.
+With respect to the air flow direction, we don't want the room's humid air to enter into other areas in the building. Therefore the ventilator will pull the air out of the room, not push it into the room. Below the ventilator will be an air inlet which brings fresh outside air via a long pipe to the opposite side of the room. Thus there should be a constant air flow through the entire room as long as the ventilator is running. The room has a door, leading to a room with low humidity. Since that door is at the opposite side as well there's a good chance the system will work, whether the door is closed or open.
 
 ![Air flow](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/02/room_planned.png)
-
