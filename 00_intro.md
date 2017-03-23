@@ -17,7 +17,11 @@ This is where automation comes very handy. Machines do tedious tasks well, so le
 
 ## The system
 
-The ventilator system comprises a controller to coordinate all the activities, a ventilator, a remote controllable heating radiator valve and several sensors. All these will form an integrated system. We want a system that is a simple to use as possible ("switch on and forget" principle). Practically, this means:
+The ventilator system comprises a controller to coordinate all the activities, a ventilator, a remote controllable heating radiator valve and several sensors. All these will form an integrated system.
+
+![Diagram](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/02/block-diagram_expanded.png)
+
+We want a system that is a simple to use as possible ("switch on and forget" principle). Practically, this means:
 
   * **Few features**. The system is there to keep the room dry by switching a fan on and off. Some extra features actually *do* add value (e.g. switch fan on for a period). But anything else is a distraction.
   * **Few configuration options**. At most a few jumpers inside the controller box.
@@ -26,7 +30,6 @@ The ventilator system comprises a controller to coordinate all the activities, a
     * No network connectivity (e.g. IoT) as this creates a regular-maintenance nightmare (security issues, regular firmware upgrades etc.) and has many other side effects (need for a secure network, encryption, ...). We might as well go back to the old, manually operated fan!
 	* No batteries as they will need to be changed which is yet another maintenance task.
   
-![Diagram](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/02/block-diagram_expanded.png)
 
 
 ### Controller
