@@ -10,7 +10,7 @@ At the start of every hour, the controller executes this sequence:
 
 ## Overrides
 
-It's always possible that someone would like to have the fan running, regardless. In that case we provide an 'Override' button. On pressing the button, the controller executes transitions into "Override mode" and executes the following sequence:
+It's always possible that someone would like to have the fan running, regardless. In that case we provide an 'Override' button. On pressing the button, the controller transitions into "Override mode" and executes the following sequence:
 
 ![Override procedure](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/02/02/override-procedure.png)
 
