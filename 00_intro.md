@@ -34,18 +34,25 @@ We want a system that is a simple to use as possible ("switch on and forget" pri
 
 ### Controller
 
-The controller measures the values from the sensors, operates the radiator valve and switches the fan on and off. For all those activities we use a microcontroller board, the [Arduino Nano](https://www.arduino.cc/en/Main/ArduinoBoardNano). This is a very compact board (18 x 45 mm). The board has got all the connections we need, most importantly, 22 pins for digital I/O and a USB port for interaction with another computer (e.g. for programming). The controller box will house the configuration options and a few buttons and displays for the day to day user interactions.
+The controller measures the values from the sensors, operates the radiator valve and switches the fan on and off. For all those activities we use a microcontroller board, the [Arduino Nano](https://www.arduino.cc/en/Main/ArduinoBoardNano). This is a very compact board (18 x 45 mm) and has got all the connections we need: 
+
+  * 22 pins for digital I/O
+  * USB port for interaction with another computer (e.g. for programming).
+  
+The controller box will house the configuration options and a few buttons and displays for the day to day user interactions.
 
 
 ### Ventilator
 
-The laundry room has an area of 19 m<sup>2</sup>, and a volume of about 49 m<sup>3</sup>.
+For the new setup we want to replace the existing ventilator. The laundry room has an area of 19 m<sup>2</sup>, and a volume of about 49 m<sup>3</sup>.
 
 ![Room](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/01/environment_room.png)
 
-In this project we want to run the fan for a continouus period of fifteen minutes at a time. To achieve efficient air flow we need a fan with an airflow of four times the room's volume per hour which means at least 200 m<sup>3</sup>. To be sure we add a headroom of ten percent. Therefore we need a ventilator that can push at least 220 m<sup>3</sup> of air per hour. For the new setup it is planned to replace the existing ventilator with a newer one, and Ventilators like that are available on the market. 
+We want to run the fan for a continouus period of fifteen minutes at a time. To achieve efficient air flow we need a fan with an airflow of four times the room's volume per hour which means at least 200 m<sup>3</sup>. To be sure we add a headroom of ten percent. Therefore we need a ventilator that can push at least 220 m<sup>3</sup> of air per hour. Ventilators like that are available on the market. 
 
-With respect to the air flow direction, we don't want the room's humid air to enter into other areas in the building. Therefore the ventilator will pull the air out of the room, not push it into the room. Below the ventilator will be an air inlet which brings fresh outside air via a long pipe to the opposite side of the room. Thus there should be a constant air flow through the entire room as long as the ventilator is running. The room has a door, leading to a room with low humidity. Since that door is at the opposite side as well there's a good chance the system will work, whether the door is closed or open.
+With respect to the air flow direction, we don't want the room's humid air to enter into other areas in the building. Therefore the ventilator will pull the air out of the room, not push it into the room. Below the ventilator will be an air inlet which brings fresh outside air via a long pipe to the opposite side of the room. Thus there should be a constant air flow through the entire room as long as the ventilator is running. 
+
+The room has a door, leading to a room with low humidity. Since that door is at the opposite side as well there's a good chance the system will work, whether the door is closed or open.
 
 ![Air flow](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/02/room_planned.png)
 
@@ -54,7 +61,8 @@ The ventilator will be switched via a relay circuit which is connected to one of
 
 ### Sensors
 
-The most important parameters we need to monitor are humidity and temperature. For each measurement we need to capture these values inside and outside the room. This will give us two pairs of temperature/humidity values per measurement. By comparing both data pairs we can determine whether the ventilator needs to be switched on. 
+The most important parameters we need to monitor are humidity and temperature. For each measurement we need to capture both these values inside and outside the room. This will give us two pairs of temperature/humidity values per measurement. By comparing both data pairs we can determine whether the ventilator needs to be switched on. 
+
 There is a sensor on the market that delivers both measurements (humidity and temperature) and works wth the Arduino Nano - the [DHT22](http://www.electroschematics.com/11291/arduino-dht22-am2302-tutorial-library). Another possible candidate is the Honeywell [HIH61XX](https://sensing.honeywell.com/honeywell-sensing-humidicon-hih6100-series-product-sheet-009059-6-en.pdf) series which may be more accurate. Someone did some [experiments](http://playground.arduino.cc/Main/HoneywellHumidIconTMDigitalHumidity-TemperatureSensors) trying to make that sensor work with the Arduino.
 
 
