@@ -50,7 +50,7 @@ The laundry room has a floor area of 19 m<sup>2</sup>, and a volume of about 49 
 
 With respect to the air flow direction, we don't want the room's humid air to enter into other areas in the building. Therefore the ventilator will pull air out of the room, not push it into the room. Below the ventilator will be an air inlet which brings fresh air from outside via a long pipe to the opposite side of the room. Thus there should be a constant air flow through the entire room as long as the ventilator is running. 
 
-The room has a door, leading to a room with low humidity. Since that door is at the opposite side as well there's a good chance the system will work, whether the door is closed or open.
+The room has a door, leading to a room with low humidity. Since that door is opposite the ventilator as well there's a good chance the system will work, whether the door is closed or open.
 
 ![Air flow](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/01/04/room_planned.png)
 
