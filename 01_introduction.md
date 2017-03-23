@@ -46,7 +46,7 @@ For various reasons the old fan will need to be replaced with a new one. One of 
 
 ![Room](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/01/03/environment_room.png)
 
-The laundry room has a floor area of 19 m<sup>2</sup>, and a volume of about 49 m<sup>3</sup>. We want to run the fan for a continouus period of fifteen minutes at a time. To achieve efficient air flow we need a fan with an airflow of four times the room's volume per hour which means at least 200 m<sup>3</sup>. To be sure we add a headroom of ten percent. Therefore we need a ventilator that can push at least 220 m<sup>3</sup> of air per hour. Ventilators like that are available on the market. 
+The laundry room has a floor area of 19 m<sup>2</sup>, and a volume of about 49 m<sup>3</sup>. We want to run the fan for a continouus period of fifteen minutes at a time. To achieve efficient air flow we need a fan with an hourly throughput of airflow of at least four times the room's volume which means at least 200 m<sup>3</sup>. To be sure we add a headroom of ten percent. Therefore we need a ventilator that can push at least 220 m<sup>3</sup> of air per hour. Ventilators like that are available on the market. 
 
 With respect to the air flow direction, we don't want the room's humid air to enter into other areas in the building. Therefore the ventilator will pull the air out of the room, not push it into the room. Below the ventilator will be an air inlet which brings fresh air from outside via a long pipe to the opposite side of the room. Thus there should be a constant air flow through the entire room as long as the ventilator is running. 
 
