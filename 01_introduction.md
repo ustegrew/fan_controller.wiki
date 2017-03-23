@@ -1,5 +1,3 @@
-# Introduction
-
 The house I live in has got a well used laundry with an attached drying room. The drying room has got wires strapped across where people can hang their washed items and leave them to dry. This means, water from the clothes evaporates into the air which brings a lot of humidity. If the conditions are right the water in the air will condense, most notably on the walls. This encourages mould to grow. I wouldn't hang my clothes into a mouldy cellar!
 
 ![Current room](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/00/room_current.png)
@@ -15,7 +13,7 @@ This is where automation comes very handy. Machines do tedious tasks well, so le
   * Operates the heating correctly to keep the money in the house.
 
 
-## The system
+# System overview
 
 The ventilator system comprises a controller to coordinate all the activities, a ventilator, a remote controllable heating radiator valve and several sensors. All these will form an integrated system.
 
@@ -32,7 +30,7 @@ We want a system that is a simple to use as possible ("switch on and forget" pri
   
 
 
-### Controller
+## Controller
 
 The controller measures the values from the sensors, operates the radiator valve and switches the fan on and off. For all those activities we use a microcontroller board, the [Arduino Nano](https://www.arduino.cc/en/Main/ArduinoBoardNano). This is a very compact board (18 x 45 mm) and has got all the connections we need: 
 
@@ -42,7 +40,7 @@ The controller measures the values from the sensors, operates the radiator valve
 The controller box will house the configuration options and a few buttons and displays for the day to day user interactions.
 
 
-### Ventilator
+## Ventilator
 
 For the new setup we want to replace the existing ventilator. The laundry room has an area of 19 m<sup>2</sup>, and a volume of about 49 m<sup>3</sup>.
 
@@ -59,18 +57,16 @@ The room has a door, leading to a room with low humidity. Since that door is at 
 The ventilator will be switched via a relay circuit which is connected to one of the digital I/O pins of the microcontroller.
 
 
-### Sensors
+## Sensors
 
 The most important parameters we need to monitor are humidity and temperature. For each measurement we need to capture both these values inside and outside the room. This will give us two pairs of temperature/humidity values per measurement. By comparing both data pairs we can determine whether the ventilator needs to be switched on. 
 
 There is a sensor on the market that delivers both measurements (humidity and temperature) and works wth the Arduino Nano - the [DHT22](http://www.electroschematics.com/11291/arduino-dht22-am2302-tutorial-library). Another possible candidate is the Honeywell [HIH61XX](https://sensing.honeywell.com/honeywell-sensing-humidicon-hih6100-series-product-sheet-009059-6-en.pdf) series which may be more accurate. Someone did some [experiments](http://playground.arduino.cc/Main/HoneywellHumidIconTMDigitalHumidity-TemperatureSensors) trying to make that sensor work with the Arduino.
 
 
-### Radiator valve
+## Radiator valve
 
-Since the radiator has to be switched on and off we need a remote controllable radiator ventile. A good candidate is the Honeywell [HR20](http://www.homexpertbyhoneywell.com/en-DE/Products/rondostat/Pages/HR-20.aspx). This is a battery driven radiator control unit with an inbuilt microcontroller. Inside the housing is a pinheader which exports power supply pins and a fully bi-directional serial interface. It should be possible to connect the unit to the Arduino controller and to remotely shut and open the valve. 
-
-The battery connection is exposed on the pin header as well, so it's possible to power the unit from the controller module. This removes the need to change batteries.
+Since the radiator has to be switched on and off we need a remote controllable radiator ventile. A good candidate is the Honeywell [HR20](http://www.homexpertbyhoneywell.com/en-DE/Products/rondostat/Pages/HR-20.aspx). This is a battery driven radiator control unit with an inbuilt microcontroller. Inside the housing is a pinheader which exports power supply pins and a fully bi-directional serial interface. It should be possible to connect the unit to the Arduino controller with a multicore cable and to remotely shut and open the valve. Since it's possible to power the unit from the controller module there's no need to change batteries.
 
 The unit has a temperature configuration (via turn ring at the front). This gives us a nice side effect that when we switch the radiator back on we'll get the room temperature back to whatever it was set before.
 
