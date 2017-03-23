@@ -19,12 +19,12 @@ The ventilator system comprises a controller to coordinate all the activities, a
 
 ![Diagram](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/02/block-diagram_expanded.png)
 
-We want a system that is a simple to use as possible ("switch on and forget" principle). Practically, this means:
+We want a system that is as simple to use as possible ("switch on and forget" principle). In practice, this means:
 
   * **Few features**. The system is there to keep the room dry by switching a fan on and off. Some extra features actually *do* add value (e.g. switch fan on for a period). But anything else is a distraction.
   * **Few configuration options**. At most a few jumpers inside the controller box.
   * **Few elements for user interaction**. All of the functions must be easy to access.
-  * **Self contained**. This means:
+  * **Self contained**:
     * No network connectivity (e.g. IoT) as this creates a regular-maintenance nightmare (security issues, regular firmware upgrades etc.) and has many other side effects (need for a secure network, encryption, ...). We might as well go back to the old, manually operated fan!
 	* No batteries as they will need to be changed which is Yet Another Maintenance Task.
   
@@ -37,16 +37,16 @@ The controller measures the values from the sensors, operates the radiator valve
   * 22 pins for digital I/O
   * USB port for interaction with another computer (e.g. for programming).
   
-The controller box will house the configuration options and a few buttons and displays for the day to day user interactions.
+The controller box will house access to the configuration options and a few buttons and displays for the day to day user interaction.
 
 
 ## Ventilator
 
-For the new setup we want to replace the existing ventilator. The laundry room has an area of 19 m<sup>2</sup>, and a volume of about 49 m<sup>3</sup>.
+For various reasons the old fan will need to be replaced with a new one. One of the major factors in choosing the right fan is the volume of air we are dealing with.
 
 ![Room](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/01/environment_room.png)
 
-We want to run the fan for a continouus period of fifteen minutes at a time. To achieve efficient air flow we need a fan with an airflow of four times the room's volume per hour which means at least 200 m<sup>3</sup>. To be sure we add a headroom of ten percent. Therefore we need a ventilator that can push at least 220 m<sup>3</sup> of air per hour. Ventilators like that are available on the market. 
+The laundry room has an area of 19 m<sup>2</sup>, and a volume of about 49 m<sup>3</sup>. We want to run the fan for a continouus period of fifteen minutes at a time. To achieve efficient air flow we need a fan with an airflow of four times the room's volume per hour which means at least 200 m<sup>3</sup>. To be sure we add a headroom of ten percent. Therefore we need a ventilator that can push at least 220 m<sup>3</sup> of air per hour. Ventilators like that are available on the market. 
 
 With respect to the air flow direction, we don't want the room's humid air to enter into other areas in the building. Therefore the ventilator will pull the air out of the room, not push it into the room. Below the ventilator will be an air inlet which brings fresh outside air via a long pipe to the opposite side of the room. Thus there should be a constant air flow through the entire room as long as the ventilator is running. 
 
