@@ -1,6 +1,6 @@
 The house I live in has got a well used laundry with an attached drying room. The drying room has got wires strapped across where people can hang their washed items and leave them to dry. This means, water from the clothes evaporates into the air which brings a lot of humidity. If the conditions are right the water in the air will condense, most notably on the walls. This encourages mould to grow. I wouldn't hang my clothes into a mouldy cellar!
 
-![Current room](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/00/room_current.png)
+![Current room](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/01/01/room_current.png)
 
 As with any problem, there are two ways to deal with the mould. The first way is to attack whenever it's there. This means regular cleaning, spraying with chemicals and so on. For obvious reasons, this is a bad way. The other way is to prevent mould from growing in the first place. We don't do bad ways! Therefore this project is about the second the better way: Ensuring that the air is out before the problems are in! We want to ensure the air in the room is always dry enough so that water stays in the air and won't become a home for the mould. The simplest way to get there is to put in a ventilator which expels the moist air so that dryer air from outside replaces it. 
 
@@ -17,7 +17,7 @@ This is where automation comes very handy. Machines do tedious tasks well, so le
 
 The ventilator system comprises a controller to coordinate all the activities, a ventilator, a remote controllable heating radiator valve and several sensors. All these will form an integrated system.
 
-![Diagram](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/02/block-diagram_expanded.png)
+![Diagram](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/01/02/block-diagram_expanded.png)
 
 We want a system that is as simple to use as possible ("switch on and forget" principle). In practice, this means:
 
@@ -44,15 +44,15 @@ The controller box will house access to the configuration options and a few butt
 
 For various reasons the old fan will need to be replaced with a new one. One of the major factors in choosing the right fan is the volume of air we are dealing with.
 
-![Room](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/01/environment_room.png)
+![Room](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/01/03/environment_room.png)
 
 The laundry room has an area of 19 m<sup>2</sup>, and a volume of about 49 m<sup>3</sup>. We want to run the fan for a continouus period of fifteen minutes at a time. To achieve efficient air flow we need a fan with an airflow of four times the room's volume per hour which means at least 200 m<sup>3</sup>. To be sure we add a headroom of ten percent. Therefore we need a ventilator that can push at least 220 m<sup>3</sup> of air per hour. Ventilators like that are available on the market. 
 
-With respect to the air flow direction, we don't want the room's humid air to enter into other areas in the building. Therefore the ventilator will pull the air out of the room, not push it into the room. Below the ventilator will be an air inlet which brings fresh outside air via a long pipe to the opposite side of the room. Thus there should be a constant air flow through the entire room as long as the ventilator is running. 
+With respect to the air flow direction, we don't want the room's humid air to enter into other areas in the building. Therefore the ventilator will pull the air out of the room, not push it into the room. Below the ventilator will be an air inlet which brings fresh air from outside via a long pipe to the opposite side of the room. Thus there should be a constant air flow through the entire room as long as the ventilator is running. 
 
 The room has a door, leading to a room with low humidity. Since that door is at the opposite side as well there's a good chance the system will work, whether the door is closed or open.
 
-![Air flow](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/02/room_planned.png)
+![Air flow](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/01/04/room_planned.png)
 
 The ventilator will be switched via a relay circuit which is connected to one of the digital I/O pins of the microcontroller.
 
