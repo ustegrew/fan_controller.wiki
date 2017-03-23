@@ -28,7 +28,7 @@ We want a system that is a simple to use as possible ("switch on and forget" pri
   * **Few elements for user interaction**. All of the functions must be easy to access.
   * **Self contained**. This means:
     * No network connectivity (e.g. IoT) as this creates a regular-maintenance nightmare (security issues, regular firmware upgrades etc.) and has many other side effects (need for a secure network, encryption, ...). We might as well go back to the old, manually operated fan!
-	* No batteries as they will need to be changed which is yet another maintenance task.
+	* No batteries as they will need to be changed which is Yet Another Maintenance Task.
   
 
 
