@@ -6,7 +6,7 @@ The house I live in has got a well used laundry with an attached drying room. Th
 
 As with any problem, there are two ways to deal with the mould. The first way is to attack whenever it's there. This means regular cleaning, spraying with chemicals and so on. For obvious reasons, this is a bad way. The other way is to prevent mould from growing in the first place. We don't do bad ways! Therefore this project is about the second the better way: Ensuring that the air is out before the problems are in! We want to ensure the air in the room is always dry enough so that water stays in the air and won't become a home for the mould. The simplest way to get there is to put in a ventilator which expels the moist air so that dryer air from outside replaces it. 
 
-The management already provided a manually controlled fan and a hygrometer in the laundry. In theory, whoever hangs laundry can switch itthe fan on if the humidity is high. The person must then remember to switch the fan off after an hour or so, otherwise the unit keeps running which wastes electricity and makes noise. The room has heating as well which should be turned off when the fan runs, and back on when the fan is off. Various other complications around the existing system mean that the theory remains just that - people either don't switch the fan on or keep forgetting to switch it off or run it with the heating wide open (blowing money out the window). 
+The management already provided a manually controlled fan and a hygrometer in the laundry. In theory, whoever hangs laundry can switch the fan on if the humidity is high. The person must then remember to switch the fan off after an hour or so, otherwise the unit keeps running which wastes electricity and makes noise. The room has heating as well which should be turned off when the fan runs, and back on when the fan is off. Various other complications around the existing system mean that the theory remains just that - people either don't switch the fan on or keep forgetting to switch it off or run it with the heating wide open (blowing money out the window). 
 
 This is where automation comes very handy. Machines do tedious tasks well, so let them kill that mould before it comes! This project provides an automatic solution which
 
@@ -17,15 +17,22 @@ This is where automation comes very handy. Machines do tedious tasks well, so le
 
 ## The system
 
-The ventilator system comprises a controller to coordinate all the activities, a ventilator, a remote controllable heating radiator valve and several sensors. All these will form an integrated system. The system is designed for minimal user interaction and should "just work". We will provide a few buttons and displays on the controller's box, but otherwise it will be a self contained system doing it's task in the background. Since there isn't any need for remote control or monitoring we won't connect the system to any network. 
+The ventilator system comprises a controller to coordinate all the activities, a ventilator, a remote controllable heating radiator valve and several sensors. All these will form an integrated system. We want a system that is a simple to use as possible ("switch on and forget" principle). Practically, this means:
 
-![Block diagram](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/02/block-diagram_expanded.png)
+  * **Few features**. The system is there to keep the room dry by switching a fan on and off. Some extra features actually *do* add value (e.g. switch fan on for a period). But anything else is a distraction.
+  * **Few configuration options**. At most a few jumpers inside the controller box.
+  * **Few elements for user interaction**. All of the functions must be easy to access.
+  * **Self contained**. This means:
+    * No network connectivity (e.g. IoT) as this creates a regular-maintenance nightmare (security issues, regular firmware upgrades etc.) and has many other side effects (need for a secure network, encryption, ...). We might as well go back to the old, manually operated fan!
+	* No batteries as they will need to be changed which is yet another maintenance task.
+  
+![Diagram](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/02/block-diagram_expanded.png)
 
 
 ### Controller
 
-The controller measures the values from the sensors, operates the radiator valve and switches the fan on and off. For all those activities we use a microcontroller board, the [Arduino Nano](https://www.arduino.cc/en/Main/ArduinoBoardNano). This is a very compact board (18 x 45 mm). The board has got all the connections we need, most importantly, 22 pins for digital I/O and a USB port for interaction with another computer (e.g. for programming).
- 
+The controller measures the values from the sensors, operates the radiator valve and switches the fan on and off. For all those activities we use a microcontroller board, the [Arduino Nano](https://www.arduino.cc/en/Main/ArduinoBoardNano). This is a very compact board (18 x 45 mm). The board has got all the connections we need, most importantly, 22 pins for digital I/O and a USB port for interaction with another computer (e.g. for programming). The controller box will house the configuration options and a few buttons and displays for the day to day user interactions.
+
 
 ### Ventilator
 
@@ -44,13 +51,17 @@ The ventilator will be switched via a relay circuit which is connected to one of
 
 ### Sensors
 
-The most important parameters we need to monitor are humidity and temperature. We need to measure these parameters inside and outside the room which will give us two pairs of temperature/humidity values. By comparing both data pairs we can determine whether the ventilator needs to be switched on. 
+The most important parameters we need to monitor are humidity and temperature. For each measurement we need to capture these values inside and outside the room. This will give us two pairs of temperature/humidity values per measurement. By comparing both data pairs we can determine whether the ventilator needs to be switched on. 
 There is a sensor on the market that delivers both measurements (humidity and temperature) and works wth the Arduino Nano - the [DHT22](http://www.electroschematics.com/11291/arduino-dht22-am2302-tutorial-library). Another possible candidate is the Honeywell [HIH61XX](https://sensing.honeywell.com/honeywell-sensing-humidicon-hih6100-series-product-sheet-009059-6-en.pdf) series which may be more accurate. Someone did some [experiments](http://playground.arduino.cc/Main/HoneywellHumidIconTMDigitalHumidity-TemperatureSensors) trying to make that sensor work with the Arduino.
 
 
 ### Radiator valve
 
-Since the radiator has to be switched on and off we need a remote controllable radiator valve. A good candidate is the Honeywell [HR20](http://www.homexpertbyhoneywell.com/en-DE/Products/rondostat/Pages/HR-20.aspx). This is a battery driven radiator valve with an inbuilt microcontroller. The speciality of this valve is that inside the housing it has a pinheader which exports power supply pins and a full bi-directional serial interface. It should be possible to connect that ventile to the Arduino controller and to remotely shut and open the valve. Since the battery connection is exposed as well, it's possible to power the unit from the controller module, which removes the need to change batteries.
+Since the radiator has to be switched on and off we need a remote controllable radiator ventile. A good candidate is the Honeywell [HR20](http://www.homexpertbyhoneywell.com/en-DE/Products/rondostat/Pages/HR-20.aspx). This is a battery driven radiator control unit with an inbuilt microcontroller. Inside the housing is a pinheader which exports power supply pins and a fully bi-directional serial interface. It should be possible to connect the unit to the Arduino controller and to remotely shut and open the valve. 
+
+The battery connection is exposed on the pin header as well, so it's possible to power the unit from the controller module. This removes the need to change batteries.
+
+The unit has a temperature configuration (via turn ring at the front). This gives us a nice side effect that when we switch the radiator back on we'll get the room temperature back to whatever it was set before.
 
 This valve has garnered some attention from the engineering community, see [here](https://www.mikrocontroller.net/articles/Heizungssteuerung_mit_Honeywell_HR20) and [here](http://wiki.carluccio.de/images/e/e1/Hr20-analyse.pdf).
 
