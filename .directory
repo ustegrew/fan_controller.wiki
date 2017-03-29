@@ -1,4 +1,7 @@
 [Dolphin]
 PreviewsShown=true
-Timestamp=2017,3,22,14,17,13
+Timestamp=2017,3,29,18,16,37
 Version=3
+
+[Settings]
+HiddenFilesShown=true
