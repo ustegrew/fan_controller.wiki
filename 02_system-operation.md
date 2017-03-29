@@ -3,7 +3,7 @@
 According to Wikidpedia, the dew point is "the temperature to which air must be cooled to become saturated with water vapor. When further cooled, the airborne water vapor will condense to form liquid dew."[1] In other words, if the temperature in the room falls below the dew point water will condense on surfaces. Once that happens the fungi will move in!
 
 
-## System operation
+## Preventing condensation
 
 To prevent condensation (and mould) our system attempts to keep the dew point a few degrees below the room temperature. We execute two methods: 
 
@@ -37,6 +37,8 @@ What we do depends on various parameters like the temperature inside, the relati
     <tr><td>&gt; 22</td><td>&gt; 70</td><td>&gt; 3</td><td><b>ON</b></td><td>25</td><td>&nbsp;</td></tr>
 </table>
 
+
+## System operation
 
 The ventilator system runs 24 hours, every day. Every five minutes the controller takes measurements of the air quality and updates the displays. If it's at the beginning of an hour the controller adjusts the fan state and radiator setting as indicated in the table [above](#actions). The fan is always running for a set delay time. The delay time can be set with a jumper inside the controller box - to either 15 minutes or 30 minutes.
 
