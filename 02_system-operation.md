@@ -42,10 +42,11 @@ What we do depends on various parameters like the temperature inside, the relati
 
 The ventilator system runs 24 hours, every day. Every five minutes the controller takes measurements of the air quality and updates the displays. If it's at the beginning of an hour the controller adjusts the fan state and radiator setting as indicated in the table [above](#actions). The fan is always running for a set delay time. The delay time can be set with a jumper inside the controller box - to either 15 minutes or 30 minutes.
 
+[Airing procedure](https://github.com/ustegrew/fan_controller/raw/master/doc/01_drawings/02/01/airing-procedure.png)
+
 It's always possible that someone would like to have the fan running, regardless. In that case the fan can be switched on via an override button on the controller's box. This will run the fan for the set delay time. 
 
 ![Override procedure](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/02/02/override-procedure.png)
-
 
 When temperature and humidity are outside of their resp. valid ranges the most likely reason will be a broken sensor. When that happens the system switches to maintenance mode. The controller will stop operating the ventilor and the heating until the problem has been fixed. Heating and ventilation can still be operated manually from buttons on the controller box. Valid ranges for temperature and humidity are -40 degC...80 degC and 0% to 100%, respectively.
 
