@@ -42,7 +42,7 @@ What we do depends on various parameters like the temperature inside, the relati
 
 The ventilator system runs 24 hours, every day. Every five minutes the controller takes measurements of the air quality and updates the displays. If it's at the beginning of an hour the controller adjusts the fan state and radiator setting as indicated in the table [above](#actions). The fan is always running for a set delay time. The delay time can be set with a jumper inside the controller box - to either 15 minutes or 30 minutes.
 
-[Airing procedure](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/02/01/airing-procedure.png)
+![Airing procedure](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/02/01/airing-procedure.png)
 
 It's always possible that someone would like to have the fan running, regardless. In that case the fan can be switched on via an override button on the controller's box. This will run the fan for the set delay time. 
 
