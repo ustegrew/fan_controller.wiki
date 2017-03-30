@@ -60,4 +60,4 @@ It's always possible that someone would like to have the fan running, regardless
 When temperature and humidity are outside of their resp. valid ranges the most likely reason will be a broken sensor. When that happens the system switches to maintenance mode. The controller will stop operating the ventilor and the heating until the problem has been fixed. Heating and ventilation can still be operated manually from buttons on the controller box. Valid ranges for temperature and humidity are -40 degC...80 degC and 0% to 100%, respectively.
 
 <hr>
-1 [Dewpoint article](https://en.wikipedia.org/wiki/Dew_point)
+1 [Dewpoint](https://en.wikipedia.org/wiki/Dew_point)
