@@ -58,14 +58,22 @@
 
 <p><img src="https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/02/01/main-loop.png" alt="Airing procedure" title="" /></p>
 
-<p>It's always possible that someone would like to have the fan running, regardless. In that case the fan can be switched on via an override button on the controller's box. This will run the fan for the set delay time. </p>
+<p>When the fan runs, the system switches the heating off (i.e. sets the termostat to a low temperature). When the fan is switched off, the heating is switched back on. Both sequences:</p>
 
-<p><img src="https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/02/02/override-procedure.png" alt="Override procedure" title="" /></p>
+<p><img src="https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/02/02/switch-sequence.png" alt="On/Off sequences" title="" /></p>
+
+<h2>Override</h2>
+
+<p>It's always possible that someone would like to have the fan running, regardless. In that case the fan can be switched on via an override button on the controller's box. This will run the fan for the set delay time.</p>
+
+<p><img src="https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/02/03/override-procedure.png" alt="Override procedure" title="" /></p>
+
+<h2>Maintenance mode</h2>
 
 <p>When temperature and humidity are outside of their resp. valid ranges the most likely reason will be a broken sensor. When that happens the system switches to maintenance mode. The controller will stop operating the ventilor and the heating until the problem has been fixed. Heating and ventilation can still be operated manually from buttons on the controller box. Valid ranges for temperature and humidity are -40 degC...80 degC and 0% to 100%, respectively.</p>
 
 <p><hr>
-[1] <a href="https://en.wikipedia.org/wiki/Dew_point">https://en.wikipedia.org/wiki/Dew_point</a></p>
+[1] <a href="https://en.wikipedia.org/wiki/Dew_point">Wikipedia::Dewpoint</a></p>
 
 </body>
 </html>
