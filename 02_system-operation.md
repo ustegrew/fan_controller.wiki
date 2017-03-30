@@ -1,6 +1,6 @@
 # Temperature, dew point, and all that
 
-According to Wikidpedia, the dew point is "the temperature to which air must be cooled to become saturated with water vapor. When further cooled, the airborne water vapor will condense to form liquid dew."<sup>[1](#fn1)</sup> In other words, if the temperature in the room falls below the dew point water will condense on surfaces. Once that happens the fungi will move in!
+According to Wikidpedia, the dew point is "the temperature to which air must be cooled to become saturated with water vapor. When further cooled, the airborne water vapor will condense to form liquid dew."<sup>[1](#user-content-fn1)</sup> In other words, if the temperature in the room falls below the dew point water will condense on surfaces. Once that happens the fungi will move in!
 
 
 ## Preventing condensation
