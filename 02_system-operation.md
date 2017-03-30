@@ -61,4 +61,4 @@ When temperature and humidity are outside of their resp. valid ranges the most l
 
 <hr/>
 
-<a name="fn_1">[1] [Dewpoint](https://en.wikipedia.org/wiki/Dew_point)</a>
+<a name="fn_1">[1] [https://en.wikipedia.org/wiki/Dew_point]</a>
