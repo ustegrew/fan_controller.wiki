@@ -12,7 +12,7 @@ To prevent condensation (and mould) our system attempts to keep the dew point a 
   
 What we do depends on various parameters like the temperature inside, the relative humidity inside and the difference between the dewpoint inside and outside.
 
-<a name="actions">
+<a name="user-content-actions">
 <!-- Could use markdown for the table, but that seems to not work sometimes   -->
 <!-- Won't use border styles but old school border attribute; so much simper! -->
 <table border="1">
@@ -40,7 +40,7 @@ What we do depends on various parameters like the temperature inside, the relati
 
 ## System operation
 
-The ventilator system runs 24 hours, every day. Every five minutes the controller takes measurements of the air quality and updates the displays. If it's at the beginning of an hour the controller adjusts the fan state and radiator setting as indicated in the table [above](#actions). The fan is always running for a set delay time. The delay time can be set with a jumper inside the controller box - to either 15 minutes or 30 minutes.
+The ventilator system runs 24 hours, every day. Every five minutes the controller takes measurements of the air quality and updates the displays. If it's at the beginning of an hour the controller adjusts the fan state and radiator setting as indicated in the table [above](#user-content-actions). The fan is always running for a set delay time. The delay time can be set with a jumper inside the controller box - to either 15 minutes or 30 minutes.
 
 ![Airing procedure](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/02/01/main-loop.png)
 
@@ -61,4 +61,4 @@ When temperature and humidity are outside of their resp. valid ranges the most l
 
 <hr/>
 
-<a name="fn1">[1] [https://en.wikipedia.org/wiki/Dew_point](https://en.wikipedia.org/wiki/Dew_point)</a>
+<a name="user-content-fn1">[1] [https://en.wikipedia.org/wiki/Dew_point](https://en.wikipedia.org/wiki/Dew_point)</a>
