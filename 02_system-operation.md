@@ -44,11 +44,20 @@ The ventilator system runs 24 hours, every day. Every five minutes the controlle
 
 ![Airing procedure](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/02/01/main-loop.png)
 
-It's always possible that someone would like to have the fan running, regardless. In that case the fan can be switched on via an override button on the controller's box. This will run the fan for the set delay time. 
+When the fan runs, the system switches the heating off (i.e. sets the termostat to a low temperature). When the fan is switched off, the heating is switched back on. Both sequences:
 
-![Override procedure](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/02/02/override-procedure.png)
+![On/Off sequences](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/02/02/switch-sequence.png)
+
+
+## Override
+
+It's always possible that someone would like to have the fan running, regardless. In that case the fan can be switched on via an override button on the controller's box. This will run the fan for the set delay time.
+
+![Override procedure](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/02/03/override-procedure.png)
+
+## Maintenance mode
 
 When temperature and humidity are outside of their resp. valid ranges the most likely reason will be a broken sensor. When that happens the system switches to maintenance mode. The controller will stop operating the ventilor and the heating until the problem has been fixed. Heating and ventilation can still be operated manually from buttons on the controller box. Valid ranges for temperature and humidity are -40 degC...80 degC and 0% to 100%, respectively.
 
 <hr>
-[1] [https://en.wikipedia.org/wiki/Dew_point](https://en.wikipedia.org/wiki/Dew_point)
+[1] [Wikipedia article, Dew point](https://en.wikipedia.org/wiki/Dew_point)
