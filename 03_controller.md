@@ -8,8 +8,9 @@ The controller box houses the microcontroller board, some interface electronics 
     * Self-contained, i.e. no connection to the internet.
     * Accomodates two temperature/humidity sensors (DHT22 or equivalent).
 	* Sensor inputs protected against short circuits and overvoltage.
-    * Mains connection via mains socket
-    * Backup: Rechargeable battery (Lead acid, sealed, maintenance free)
+    * Mains connection via mains socket.
+    * Backup: Rechargeable battery (Lead acid, sealed, maintenance free).
+	
   * Activity
     * Sensor readout every five minutes.
     * User interface update with every sensor readout.
@@ -26,22 +27,22 @@ The controller box houses the microcontroller board, some interface electronics 
  
 ## System details
  
-  (1)  Detail display. Shows detailed information on items selected via the two scroll buttons, (2) and (3).<br/>
-  (2)  Item selection (up). Scrolls the detail display (1) up by one data item.<br/>
-  (3)  Item selection (down). Scrolls the detail display (1) down by one data item.<br/>
+  (1)  Details display. Shows detailed information on items selected via the two scroll buttons, (2) and (3).<br/>
+  (2)  Item selection (up). Scrolls the details display (1) up by one data item.<br/>
+  (3)  Item selection (down). Scrolls the details display (1) down by one data item.<br/>
   (4)  Detail group indicator, air quality. Lit when the display shows details about the air quality.<br/>
-  (5)  Detail group indicator, set parameters. Lit when the display shows system set parameters (e.g. The set room temperature).<br/>
+  (5)  Detail group indicator, set parameters. Lit when the display shows system set parameters (e.g. the set room temperature).<br/>
   (6)  Detail group indicator, other details. Lit when the display shows other details (e.g. on failure).<br/>
 
 
 ## Status lights
 
-  (8)  Fan runs.<br/>
-  (9)  State: Inside temperature has reached the upper threshold where it's not worth heating further.<br/>
-  (10) State: Inside humidity is high, fan should run if outside air is better.<br/>
-  (11) State: Outside humidity is high, no point retrieving air from outside.<br/>
-  (12) Nothing can be done to improve air quality inside. Lit when states (9), (10) and (11) are fulfilled.<br/>
-  (13) System in maintenance mode. All automatic operations are suspended until the fault has been fixed. Details via details display.<br/>
+  (8)  State: Fan running.<br/>
+  (9)  State: Inside temperature high.<br/>
+  (10) State: Inside humidity is high.<br/>
+  (11) State: Outside humidity is high.<br/>
+  (12) Can't improve air quality at the moment. Lit when states (9), (10) and (11) are fulfilled.<br/>
+  (13) System in maintenance mode. All automatic operations are suspended until the fault has been fixed. Details via details display (1).<br/>
 
 
 ## Controls
@@ -49,3 +50,4 @@ The controller box houses the microcontroller board, some interface electronics 
   (7)  Manual override: Run fan manually for the time set by the FAN_RUN_TIME jumper (on system board, inside the box). Will either run 15 minutes (Jumper open) or 30 minutes (Jumper closed).<br/>
   (14) Increase set temperature. Only works when the system is in maintenance mode due to broken sensor.<br/>
   (15) Decrease set temperature. Only works when the system is in maintenance mode due to broken sensor.<br/>
+
