@@ -61,7 +61,7 @@ The ventilator will be switched via a relay circuit which is connected to one of
 
 The most important parameters we need to monitor are humidity and temperature. For each measurement we need to capture both these values inside and outside the room. This will give us two pairs of temperature/humidity values per measurement. By comparing both data pairs we can determine whether the ventilator needs to be switched on. 
 
-There is a sensor on the market that delivers both measurements (humidity and temperature) and works wth the Arduino Nano - the [DHT22](http://www.electroschematics.com/11291/arduino-dht22-am2302-tutorial-library). Another possible candidate is the Honeywell [HIH61XX](https://sensing.honeywell.com/honeywell-sensing-humidicon-hih6100-series-product-sheet-009059-6-en.pdf) series which may be more accurate. Someone did some [experiments](http://playground.arduino.cc/Main/HoneywellHumidIconTMDigitalHumidity-TemperatureSensors) trying to make that sensor work with the Arduino.
+There is a sensor on the market that delivers both measurements (humidity and temperature) and works with the Arduino Nano - the [DHT22](http://www.electroschematics.com/11291/arduino-dht22-am2302-tutorial-library). Another possible candidate is the Honeywell [HIH61XX](https://sensing.honeywell.com/honeywell-sensing-humidicon-hih6100-series-product-sheet-009059-6-en.pdf) series which may be more accurate. Someone did some [experiments](http://playground.arduino.cc/Main/HoneywellHumidIconTMDigitalHumidity-TemperatureSensors) trying to make that sensor work with the Arduino.
 
 
 ## Radiator valve
@@ -71,4 +71,5 @@ Since the radiator has to be switched on and off we need a remote controllable r
 The unit has a temperature configuration (via turn ring at the front). This gives us a nice side effect that when we switch the radiator back on we'll get the room temperature back to whatever it was set before.
 
 This valve has garnered some attention from the engineering community, see [here](https://www.mikrocontroller.net/articles/Heizungssteuerung_mit_Honeywell_HR20) and [here](http://wiki.carluccio.de/images/e/e1/Hr20-analyse.pdf).
+
 

@@ -1,0 +1,44 @@
+The controller and the peripherals communicate using a design which minimizes risks from lightning strikes or mechanical damage. We also use the communication lines to power the peripherals.
+
+
+# Overview
+
+Communication happens by sending signal tones (fixed frequency sine signals) between the controller and the peripherals. These tones are just AC signals which makes it easier to incorporate surge protection into the lines.
+
+[img01]
+
+
+All communication is digital. We encode bits by presence / absence of a sine tone.
+
+[img02]
+
+
+
+
+
+
+
+
+
+To get the operation right the controller needs to communicate with all the peripherals. The communication scheme must provide the necessary paths whilst mitigating risks to the system.
+
+# Communication, by Peripherals
+
+## Sensors
+
+We measure humidity and temperature with a sensor that measures both parameters and delivers the measurement data digitally. We use two sensors, one inside the building and the other one one outside. With five minutes between measurements there's plenty of time to retrieve the measurement values. Therefore we can afford low speed communication. There are multiple risks from the outside that can endanger the system:
+
+* **Lightning strikes**. Whilst we can't protect the system from a direct strike we can provide near strike protection. If unchallenged near strikes can lead to electrical surges that destroy circuitry. 
+* **Mechanical damage** to the cabling or the outside sensor. This can include water damage.
+
+The inside sensor is less at risk, mainly from near ligtning strikes, due to EMF influences. Risk of mechanical damage to sensor or cabling is negligible as they're located inside the building.
+
+### Mitigation
+
+The low speed helps especially with the communication with the outside sensor.
+
+
+## Heating valve
+
+### Mitigation
+
