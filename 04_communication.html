@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+	"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+<title>04_communication.html</title>
+
+</head>
+
+<body>
+
+<p>The controller and the peripherals communicate using a design which minimizes risks from lightning strikes or mechanical damage. We also use the communication lines to power the peripherals. Here are some of the risks we have to minimize:</p>
+
+<ul>
+<li><strong>Lightning strikes</strong>. Whilst we can't protect the system from a direct strike we can provide near strike protection. If unchallenged near strikes can lead to electrical surges that destroy circuitry. </li>
+<li><strong>Mechanical damage</strong> to the cabling or the outside sensor. This can include water damage.</li>
+</ul>
+
+<h1>Overview</h1>
+
+<p>Communication happens by sending signal tones (fixed frequency sine signals) between the controller and the peripherals. These tones are just AC signals which makes it easier to incorporate surge protection into the lines.</p>
+
+<p>[img01]</p>
+
+<p>All communication is digital. We encode the binary signals by presence or absence of a sine tone. "Tone present" means TRUE (1) and "tone absent" means FALSE (0).</p>
+
+<p>[img02]</p>
+
+<p>There are several digital streams, some carrying data, others carrying control signals. For each data stream we use a unique signal tone frequency (channel).</p>
+
+<p>[img03]</p>
+
+<p>A communication line can carry multiple signal channels. Logic levels are transmitted by switching the resp. tones on and off.</p>
+
+<p>[img04]</p>
+
+<h2>Surge protection</h2>
+
+<p>The greatest risk to the system comes from (near) lightning strikes. These are discharges through (sometimes) hundreds of meters of air due to high potential differences. They can transport high amounts of energy and cause extensive damage in affected electronics. Near strikes aren't just a theoretical threat - I witnessed several events and one such strike took out an entire PBX system.</p>
+
+<p>Lightning strikes damage equipment mainly due to two reasons:</p>
+
+<ul>
+<li><strong>Currents</strong>. When a strike hits electrical currents occur and can find a path across nearby electronics.</li>
+<li><strong>EMF</strong>. A lightning strike will emit electromagnetic energy with frequencies up to 30MHz.</li>
+</ul>
+
+<p>[img05]</p>
+
+<p>Surge protection systems need to employ high frequency design and capability for large current spikes to protect circuits adequately. With all protection measures, however, it's unlikely that we can protect against direct strikes or even very near strikes of a few meters away. Anyway, if a direct strike happens we'd be having bigger problems than a broken ventilator!</p>
+
+</body>
+</html>

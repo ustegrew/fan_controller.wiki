@@ -16,10 +16,29 @@ All communication is digital. We encode the binary signals by presence or absenc
 [img02]
 
 
-There are several digital streams, some carrying data, others carrying control signals. Each of these streams has got an associated signal tone frequency (channel). 
+There are several digital streams, some carrying data, others carrying control signals. For each data stream we use a unique signal tone frequency (channel).
 
 [img03]
 
+
+A communication line can carry multiple signal channels. Logic levels are transmitted by switching the resp. tones on and off.
+
+[img04]
+
+
+## Surge protection
+
+The greatest risk to the system comes from (near) lightning strikes. These are discharges through (sometimes) hundreds of meters of air due to high potential differences. They can transport high amounts of energy and cause extensive damage in affected electronics. Near strikes aren't just a theoretical threat - I witnessed several events and one such strike took out an entire PBX system.
+
+Lightning strikes damage equipment mainly due to two reasons:
+
+  * **Currents**. When a strike hits electrical currents occur and can find a path across nearby electronics.
+  * **EMF**. A lightning strike will emit electromagnetic energy with frequencies up to 30MHz.
+
+[img05]
+
+
+Surge protection systems need to employ high frequency design and capability for large current spikes to protect circuits adequately. With all protection measures, however, it's unlikely that we can protect against direct strikes or even very near strikes of a few meters away. Anyway, if a direct strike happens we'd be having bigger problems than a broken ventilator!
 
 
 
