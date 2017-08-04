@@ -18,23 +18,25 @@
 <li><strong>Mechanical damage</strong> to the cabling or the outside sensor. This can include water damage.</li>
 </ul>
 
+<p>[img01]</p>
+
 <h1>Overview</h1>
 
 <p>Communication happens by sending signal tones (fixed frequency sine signals) between the controller and the peripherals. These tones are just AC signals which makes it easier to incorporate surge protection into the lines.</p>
 
-<p>[img01]</p>
+<p>[img02]</p>
 
 <p>All communication is digital. We encode the binary signals by presence or absence of a sine tone. "Tone present" means TRUE (1) and "tone absent" means FALSE (0).</p>
 
-<p>[img02]</p>
+<p>[img03]</p>
 
 <p>There are several digital streams, some carrying data, others carrying control signals. For each data stream we use a unique signal tone frequency (channel).</p>
 
-<p>[img03]</p>
+<p>[img04]</p>
 
 <p>A communication line can carry multiple signal channels. Logic levels are transmitted by switching the resp. tones on and off.</p>
 
-<p>[img04]</p>
+<p>[img05]</p>
 
 <h2>Surge protection</h2>
 
@@ -47,7 +49,7 @@
 <li><strong>EMF</strong>. A lightning strike will emit electromagnetic energy with frequencies up to 30MHz.</li>
 </ul>
 
-<p>[img05]</p>
+<p>[img06]</p>
 
 <p>Surge protection systems need to employ high frequency design and capability for large current spikes to protect circuits adequately. With all protection measures, however, it's unlikely that we can protect against direct strikes or even very near strikes of a few meters away. Anyway, if a direct strike happens we'd be having bigger problems than a broken ventilator!</p>
 
