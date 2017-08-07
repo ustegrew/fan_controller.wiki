@@ -30,24 +30,24 @@ Using switched tones makes it possible to send signals across transformer separa
 ![img06](#url)
 
 
-Protection measures are explained [here](#link).
+Protection measures are explained [here](https://github.com/ustegrew/fan_controller/wiki/05_surge-protection).
 
 
 ## Switched tone signalling
 
 Switching a carrier on and off produces a wide spectrum with large side bands around the carrier frequency. Each side band contains multiple lobes which makes it look like a comb facing upwards. It turns out that the lobes are spaced apart by the switching frequency. For example, if we switch the carrier on and off a thousand times per second we will see a lobe every kHz. 
 
-![img](#url)
+![img07](#url)
 
 
 With respect to the bandpass filter at the receiving end - if it is too narrow we might filter between two lobes and thus miss the switched carrier.
 
-![img](url)
+![img08](#url)
 
 
 The filter needs to capture the lobe at the center (the carrier frequency) plus a few lobes to the left and the right of the carrier. At each receiving end we need a bandpass filter which has a particular "table top" characteristics, i.e. with a flat top and steep sides. For each channel we'll be using a bandpass with a passband of 4 kHz, i.e. 2 kHz to the right and left of the carrier.
 
-![img](#url)
+![img09](#url)
 
 
  This should cater for a maximum switching frequency of 1.5 kHz. However, to make communication reliable we set the switching frequency to two and a half times less than the width of side band, i.e. 2kHz / 2.5 which is 800Hz. Since we transmit very little data from/to sensors and heating valve we don't need high speed data transfer; 800 Baud should be more than enough for this application.

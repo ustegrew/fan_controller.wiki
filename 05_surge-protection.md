@@ -18,15 +18,16 @@ Lightning strikes damage equipment mainly due to two reasons:
 ![img01](#url)
 
 
-Surge protection systems need to employ high frequency design and capability for large current spikes to protect circuits adequately. With all protection measures, however, it's unlikely that we can protect against direct strikes or even very near strikes of a few meters away. On two wire lines there are mainly two types of lightning strike impact:
+ On two wire lines there are mainly two types of lightning strike impact:
 
   * **Differential** surges. These are surges where one wire experiences a higher impact than the other, leading to a voltage difference between both wires. This is the more dangerous form of surge.
   * **Common mode** strikes. These are strikes where both wires experience (nearly) the same impact, i.e. there's a relatively small voltage difference between the wires.
 
 ![img02](#url)
 
-
 Most likely, our setup will encounter near strikes causing common mode surges.
+
+Surge protection systems need to employ high frequency design and capability for large current spikes to protect circuits adequately from near strikes. It's unlikely that we can protect against direct strikes or even very near strikes of a few meters away.
 
 We employ several mechanisms to protect against electrical surges. Together these parts form a multilayered defense against surges. They don't all engage at the same time, though; some devices react faster than others.:
 
@@ -36,7 +37,7 @@ We employ several mechanisms to protect against electrical surges. Together thes
   * **Transformer separation**. A passive defense. A transformer separates the electronics from the communication line and blocks common mode surges.
   * **Twisted pair wiring**. Another passive defense. Reduces the risk of differential surges.
 
-![img03](#url)
+![img03](#url) -> Incoporate 'inside' vs 'outside' in illustration.
 
 
 ## Mechanical damage
