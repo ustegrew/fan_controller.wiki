@@ -1,6 +1,6 @@
 The controller and the peripherals communicate using a design which minimizes risks from lightning strikes or mechanical damage. We also use the communication lines to power the peripherals. 
 
-![img01](#url)
+![img01](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/04/01/01.png)
 
 
 Communication happens by sending signal tones (fixed frequency sine signals) between the controller and the peripherals. These tones are just AC signals which makes it easier to incorporate surge protection into the lines.
