@@ -27,9 +27,9 @@ Lightning strikes damage equipment mainly due to two reasons:
 
 Most likely, our setup will encounter near strikes causing common mode surges.
 
-Surge protection systems need to employ high frequency design and capability for large current spikes to protect circuits adequately from near strikes. It's unlikely that we can protect against direct strikes or even very near strikes of a few meters away.
+Our surge protection systems need to employ high frequency design and capability for large current spikes to protect circuits adequately from near strikes. It's unlikely that we can protect against direct strikes or even very near strikes of a few meters away.
 
-We employ several mechanisms to protect against electrical surges. Together these parts form a multilayered defense against surges. They don't all engage at the same time, though; some devices react faster than others.:
+We employ several mechanisms to protect against electrical surges. Together these parts form a multilayered defense against surges. They don't all engage at the same time, though; some devices react faster than others:
 
   * **TVS diodes** (outside, inside). A TVS diode is a fast reacting device which clamps the voltage across its terminals so the voltage doesn't exceed a given maximum level. We use TVS diodes on the circuit side and on the communication link side.
   * **Discharge tube arrestor**. This is a tube which contains an inert gas across a spark gap. As long as the voltage across the spark gap is lower than a given trigger voltage the gas has a very high resistance. Once the voltage rises above the trigger level the gas ionizes and becomes a very good conductor. Gas discharge tubes can take huge surge currents. They aren't fast enough though; that's why we use them in combination with the TVS diodes.
@@ -53,4 +53,4 @@ Mainly due to animals gnawing on the cables, kids playing and their football sco
 
 ## In summa...
 
-Adequate protection of the system is a balancing act, but once we get this right it should help with a system that runs for a long time. We don't want to build to fail.
+Adequate protection of the system is a balancing act, but once we get this right it should help with a system that runs for a long time. We don't want to build-to-fail.
