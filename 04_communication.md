@@ -3,8 +3,6 @@ The controller and the peripherals communicate using a design which minimizes ri
 ![img01](#url)
 
 
-# Overview
-
 Communication happens by sending signal tones (fixed frequency sine signals) between the controller and the peripherals. These tones are just AC signals which makes it easier to incorporate surge protection into the lines.
 
 ![img02](#url)
@@ -33,7 +31,7 @@ Using switched tones makes it possible to send signals across transformer separa
 Protection measures are explained [here](https://github.com/ustegrew/fan_controller/wiki/05_surge-protection).
 
 
-## Switched tone signalling
+# Switched tone signalling
 
 Switching a carrier on and off produces a wide spectrum with large side bands around the carrier frequency. Each side band contains multiple lobes which makes it look like a comb facing upwards. It turns out that the lobes are spaced apart by the switching frequency. For example, if we switch the carrier on and off a thousand times per second we will see a lobe every kHz. 
 
