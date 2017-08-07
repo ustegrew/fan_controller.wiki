@@ -1,46 +1,60 @@
-The controller and the peripherals communicate using a design which minimizes risks from lightning strikes or mechanical damage. We also use the communication lines to power the peripherals. Here are some of the risks we have to minimize:
+The controller and the peripherals communicate using a design which minimizes risks from lightning strikes or mechanical damage. We also use the communication lines to power the peripherals. 
 
-* **Lightning strikes**. Whilst we can't protect the system from a direct strike we can provide near strike protection. If unchallenged near strikes can lead to electrical surges that destroy circuitry. 
-* **Mechanical damage** to the cabling or the outside sensor. This can include water damage.
-
-[img01]
+![img01](#url)
 
 
 # Overview
 
 Communication happens by sending signal tones (fixed frequency sine signals) between the controller and the peripherals. These tones are just AC signals which makes it easier to incorporate surge protection into the lines.
 
-[img02]
+![img02](#url)
 
 
 All communication is digital. We encode the binary signals by presence or absence of a sine tone. "Tone present" means TRUE (1) and "tone absent" means FALSE (0).
 
-[img03]
+![img03](#url)
 
 
-There are several digital streams, some carrying data, others carrying control signals. For each data stream we use a unique signal tone frequency (channel).
+There are several digital streams, some carrying data, others carrying control signals. For each data stream we use a unique signal tone frequency (channel). At the receiving end we use a filter bank to separate the channels.
 
-[img04]
+![img04](#url)
 
 
 A communication line can carry multiple signal channels. Logic levels are transmitted by switching the resp. tones on and off.
 
-[img05]
+![img05](#url)
 
 
-## Surge protection
+Using switched tones makes it possible to send signals across transformer separated lines and incorporate surge protection measures.
 
-The greatest risk to the system comes from (near) lightning strikes. These are discharges through (sometimes) hundreds of meters of air due to high potential differences. They can transport high amounts of energy and cause extensive damage in affected electronics. Near strikes aren't just a theoretical threat - I witnessed several events and one such strike took out an entire PBX system.
-
-Lightning strikes damage equipment mainly due to two reasons:
-
-  * **Currents**. When a strike hits electrical currents occur and can find a path across nearby electronics.
-  * **EMF**. A lightning strike will emit electromagnetic energy with frequencies up to 30MHz.
-
-[img06]
+![img06](#url)
 
 
-Surge protection systems need to employ high frequency design and capability for large current spikes to protect circuits adequately. With all protection measures, however, it's unlikely that we can protect against direct strikes or even very near strikes of a few meters away. Anyway, if a direct strike happens we'd be having bigger problems than a broken ventilator!
+Protection measures are explained [here](#link).
+
+
+## Switched tone signalling
+
+Switching a carrier on and off produces a wide spectrum with large side bands around the carrier frequency. Each side band contains multiple lobes which makes it look like a comb facing upwards.
+
+![img](#url)
+
+
+The comb shaped spectrum requires a bandpass filter at the receiving end which has a particular table top characteristics, i.e. steep sides and a flat top.
+
+![img](#url)
+
+
+If the bandpass filter is too narrow we might filter between two lobes and thus miss the switched carrier.
+
+![img](#url)
+
+
+It turns out that the lobes are spaced apart by the switching frequency. In my tests I switched a 25 kHz carrier about 260 times per second and got a spectrum with lobes that were 260 Hz apart.
+
+
+## Bit rate
+
 
 
 
