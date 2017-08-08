@@ -52,7 +52,7 @@ Switching a carrier on and off produces a wide spectrum with large side bands ar
 
 With respect to the bandpass filter at the receiving end - if it is too narrow we might filter between two lobes and thus miss the switched carrier.
 
-![img07](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/misc/noimage.png)
+![img07](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/04/07/07.png)
 
 
 The filter needs to capture the lobe at the center (the carrier frequency) plus a few lobes to the left and the right of the carrier. At each receiving end we need a bandpass filter which has a particular "table top" characteristics, i.e. with a flat top and steep sides. For each channel we'll be using a bandpass with a passband of 4 kHz, i.e. 2 kHz to the right and left of the carrier.
