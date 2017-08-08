@@ -55,12 +55,12 @@ With respect to the bandpass filter at the receiving end - if it is too narrow w
 ![img07](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/04/07/07.png)
 
 
-The filter needs to capture the lobe at the center (the carrier frequency) plus a few lobes to the left and the right of the carrier. At each receiving end we need a bandpass filter which has a particular "table top" characteristics, i.e. with a flat top and steep sides. For each channel we'll be using a bandpass with a passband of 4 kHz, i.e. 2 kHz to the right and left of the carrier.
+The filter needs to capture the lobe at the center (the carrier frequency) plus a few lobes to the left and the right of the carrier. At each receiving end we need a bandpass filter which has a particular "table top" characteristics, i.e. with a flat top and steep sides.
 
-![img08](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/misc/noimage.png)
+![img08](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/04/08/08.png)
 
 
- This should cater for a maximum switching frequency of 1.5 kHz. However, to make communication reliable we set the switching frequency to two and a half times less than the width of side band, i.e. 2kHz / 2.5 which is 800Hz. Since we transmit very little data from/to sensors and heating valve we don't need high speed data transfer; 800 Baud should be more than enough for this application.
+For each channel we'll be using a bandpass with a passband of 4 kHz, i.e. 2 kHz to the right and left of the carrier. This should cater for a maximum switching frequency of 1.5 kHz. However, to make communication reliable we set the switching frequency to two and a half times less than the width of side band, i.e. 2kHz / 2.5 which is 800Hz. Since we transmit very little data from/to sensors and heating valve we don't need high speed data transfer; 800 Baud should be more than enough for this application.
 
 
 
