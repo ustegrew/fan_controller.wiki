@@ -32,7 +32,7 @@ The WR_EN flag determines who listens to the data stream:
 
 A communication line carries all three channels simultaneously. 
 
-![img04](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/misc/noimage.png)
+![img04](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/04/04/04.png)
 
 
 Using switched tones makes it possible to send signals across transformer separated lines and incorporate surge protection measures. 
