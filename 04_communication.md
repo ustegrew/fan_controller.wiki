@@ -13,7 +13,22 @@ All communication is digital. We encode the binary signals by presence or absenc
 ![img03](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/04/03/03.png)
 
 
-There are several digital streams, some carrying data, others carrying control signals. For each data stream we use a unique signal tone frequency (channel). 
+There are several digital streams, some carrying data, others carrying control signals. For each data stream we use a unique signal tone frequency (channel). Channel designations:
+
+| Channel# | Carrier [kHz] | Stream  | Meaning                         |
+| -------- | ------------- | ------- | ------------------------------- |
+| 1        | 15            | WR\_EN  | WRite\_ENable                   |
+| 2        | 20            | DATA    | Data stream                     |
+| 3        | 25            | CLK     | Clock stream                    |
+
+
+Regards WR_EN flag:
+
+| Value | Meaning                                                   |
+| ----- | --------------------------------------------------------- |
+| FALSE | Controller listens to data stream from a periphery device |
+| TRUE  | Controller writes data stream to a periphery device       |
+
 
 ![img04](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/misc/noimage.png)
 
@@ -23,12 +38,7 @@ A communication line can carry multiple signal channels. At the receiving end we
 ![img05](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/misc/noimage.png)
 
 
-Using switched tones makes it possible to send signals across transformer separated lines and incorporate surge protection measures.
-
-![img06](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/misc/noimage.png)
-
-
-Protection measures are explained [here](https://github.com/ustegrew/fan_controller/wiki/05_surge-protection).
+Using switched tones makes it possible to send signals across transformer separated lines and incorporate surge protection measures. Protection measures are explained [here](https://github.com/ustegrew/fan_controller/wiki/05_surge-protection).
 
 
 # Switched tone signalling
