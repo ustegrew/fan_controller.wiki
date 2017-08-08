@@ -1,4 +1,4 @@
-The controller and the peripherals communicate using a design which minimizes risks from lightning strikes or mechanical damage. We also use the communication lines to power the peripherals. 
+The controller and the peripherals communicate using a design which minimizes risks from lightning strikes or mechanical damage. We also use the communication lines to power the peripherals. For each peripheral, there is one comms line to the controller.
 
 ![img01](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/04/01/01.png)
 
@@ -30,12 +30,17 @@ The WR_EN flag determines who listens to the data stream:
 | TRUE  | Controller writes data stream to a periphery device       |
 
 
-A communication line carries multiple signal channels simultaneously. 
+A communication line carries all three channels simultaneously. 
 
-![img05](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/misc/noimage.png)
+![img04](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/misc/noimage.png)
 
 
-Using switched tones makes it possible to send signals across transformer separated lines and incorporate surge protection measures. Protection measures are explained [here](https://github.com/ustegrew/fan_controller/wiki/05_surge-protection).
+Using switched tones makes it possible to send signals across transformer separated lines and incorporate surge protection measures. 
+
+![img05](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/04/05/05.png)
+
+
+Protection measures are explained [here](https://github.com/ustegrew/fan_controller/wiki/05_surge-protection).
 
 
 # Switched tone signalling
