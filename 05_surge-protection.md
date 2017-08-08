@@ -15,7 +15,7 @@ Lightning strikes damage equipment mainly due to two reasons:
   * **Currents**. When a strike hits electrical currents occur and can find a path across nearby electronics.
   * **EMF**. A lightning strike will emit electromagnetic energy with frequencies up to 30MHz.
 
-![img01](#url)
+![img01](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/misc/noimage.png)
 
 
  On two wire lines there are mainly two types of lightning strike impact:
@@ -23,7 +23,7 @@ Lightning strikes damage equipment mainly due to two reasons:
   * **Differential** surges. These are surges where one wire experiences a higher impact than the other, leading to a voltage difference between both wires. This is the more dangerous form of surge.
   * **Common mode** strikes. These are strikes where both wires experience (nearly) the same impact, i.e. there's a relatively small voltage difference between the wires.
 
-![img02](#url)
+![img02](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/misc/noimage.png)
 
 Most likely, our setup will encounter near strikes causing common mode surges.
 
@@ -37,7 +37,7 @@ We employ several mechanisms to protect against electrical surges. Together thes
   * **Transformer separation**. A passive defense. A transformer separates the electronics from the communication line and blocks common mode surges.
   * **Twisted pair wiring**. Another passive defense. Reduces the risk of differential surges.
 
-![img03](#url) -> Incoporate 'inside' vs 'outside' in illustration.
+![img03](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/misc/noimage.png) -> Incoporate 'inside' vs 'outside' in illustration.
 
 
 ## Mechanical damage
@@ -48,7 +48,7 @@ Mainly due to animals gnawing on the cables, kids playing and their football sco
   * **Active overcurrent protection** in the power amplifier on the controller side.
   * **High output impedance** circuits in the periphery modules.
   
-![img04](#url)
+![img04](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/misc/noimage.png)
 
 
 ## In summa...
