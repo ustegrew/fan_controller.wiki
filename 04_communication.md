@@ -13,7 +13,7 @@ All communication is digital. We encode the binary signals by presence or absenc
 ![img03](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/04/03/03.png)
 
 
-There are several digital streams, some carrying data, others carrying control signals. For each data stream we use a unique signal tone frequency (channel). Channel designations:
+There are several digital streams, some carrying data, others carrying control signals. For each data stream we use a unique signal tone frequency (channel). We use three channels, identified by their channel number:
 
 | Channel# | Carrier [kHz] | Stream  | Meaning                         |
 | -------- | ------------- | ------- | ------------------------------- |
@@ -22,7 +22,7 @@ There are several digital streams, some carrying data, others carrying control s
 | 3        | 25            | CLK     | Clock stream                    |
 
 
-Regards WR_EN flag:
+The WR_EN flag determines who listens to the data stream:
 
 | Value | Meaning                                                   |
 | ----- | --------------------------------------------------------- |
@@ -30,10 +30,7 @@ Regards WR_EN flag:
 | TRUE  | Controller writes data stream to a periphery device       |
 
 
-![img04](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/misc/noimage.png)
-
-
-A communication line can carry multiple signal channels. At the receiving end we use a filter bank to separate the channels.
+A communication line carries multiple signal channels simultaneously.
 
 ![img05](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/misc/noimage.png)
 
