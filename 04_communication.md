@@ -30,7 +30,7 @@ The WR_EN flag determines who listens to the data stream:
 | TRUE  | Controller writes data stream to a periphery device       |
 
 
-A communication line carries multiple signal channels simultaneously.
+A communication line carries multiple signal channels simultaneously. 
 
 ![img05](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/misc/noimage.png)
 
