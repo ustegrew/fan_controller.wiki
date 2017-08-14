@@ -1,4 +1,4 @@
-The controller and the peripherals communicate using a design which minimizes risks from lightning strikes or mechanical damage. We also use the communication lines to power the peripherals. For each peripheral, there is one comms line to the controller.
+The controller and the peripherals communicate using a design which minimizes risks from lightning strikes or mechanical damage. For each peripheral, there is one comms line to the controller.
 
 ![img01](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/04/01/01.png)
 
