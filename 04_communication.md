@@ -13,24 +13,15 @@ All communication is digital. We encode the binary signals by presence or absenc
 ![img03](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/04/03/03.png)
 
 
-There are several digital streams, some carrying data, others carrying control signals. For each data stream we use a unique signal tone frequency (channel). We use three channels, identified by their channel number:
+There are several digital streams, some carrying data, others carrying control signals. For each data stream we use a unique signal tone frequency (channel). We use two channels, identified by their channel number:
 
 | Channel# | Carrier [kHz] | Stream  | Meaning                         |
 | -------- | ------------- | ------- | ------------------------------- |
-| 1        | 15            | WR\_EN  | WRite\_ENable                   |
-| 2        | 20            | DATA    | Data stream                     |
-| 3        | 25            | CLK     | Clock stream                    |
+| 1        | 15            | SDA     | Data stream                     |
+| 2        | 25            | SCL     | Clock stream                    |
 
 
-The WR_EN flag determines who listens to the data stream:
-
-| Value | Meaning                                                   |
-| ----- | --------------------------------------------------------- |
-| FALSE | Controller listens to data stream from a periphery device |
-| TRUE  | Controller writes data stream to a periphery device       |
-
-
-A communication line carries all three channels simultaneously. 
+A communication line carries all two channels simultaneously. 
 
 ![img04](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/04/04/04.png)
 
@@ -63,7 +54,9 @@ The filter needs to capture the lobe at the center (the carrier frequency) plus 
 For each channel we'll be using a bandpass with a passband of 4 kHz, i.e. 2 kHz to the right and left of the carrier. This should cater for a maximum switching frequency of 1.5 kHz. However, to make communication reliable we set the switching frequency to two and a half times less than the width of side band, i.e. 2kHz / 2.5 which is 800Hz. Since we transmit very little data from/to sensors and heating valve we don't need high speed data transfer; 800 Baud should be more than enough for this application.
 
 
+# I2C architecture
 
+This system has got one controller and several peripherals. Various communication architectures cater for this scenario. We choose the I2C architecture because it works with a simple setup (a single bus for multiple stakeholders) and is widely used with Arduino libraries available to support it.
 
 
 
