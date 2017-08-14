@@ -23,7 +23,7 @@ The controller box houses the microcontroller board, some interface electronics 
 
 # User interface
 
- ![front-panel](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/03/01/controller_box_front-panel_ui_annotations.png)
+ ![front-panel](img/03/01/controller_box_front-panel_ui_annotations.png)
  
 ## System details
  

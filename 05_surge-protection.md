@@ -15,7 +15,7 @@ Lightning strikes damage equipment mainly due to two reasons:
   * **Currents**. When a strike hits electrical currents occur and can find a path across nearby electronics.
   * **EMF**. A lightning strike will emit electromagnetic energy with frequencies up to 30MHz.
 
-![img01](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/05/01/01.png)
+![img01](img/05/01/01.png)
 
 
  On two wire lines there are mainly two types of lightning strike impact:
@@ -23,7 +23,7 @@ Lightning strikes damage equipment mainly due to two reasons:
   * **Differential** strikes. These are strikes where one wire experiences a higher impact than the other, leading to a voltage difference between both wires. This is the more dangerous form of surge.
   * **Common mode** strikes. These are strikes where both wires experience (nearly) the same impact, i.e. there's a relatively small voltage difference between the wires.
 
-![img02](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/05/02/02.png)
+![img02](img/05/02/02.png)
 
 
 As we are using twisted pair wiring our setup is likely to encounter common mode surges.
@@ -38,7 +38,7 @@ We employ several mechanisms to protect against electrical surges. Together thes
   * **Transformer separation**. A passive defense. A transformer separates the electronics from the communication line and blocks common mode surges.
   * **Twisted pair wiring**. Another passive defense. Reduces the risk of differential surges.
 
-![img03](https://raw.githubusercontent.com/ustegrew/fan_controller/master/doc/01_drawings/05/03/03.png)
+![img03](img/05/03/03.png)
 
 
 ## Mechanical damage
