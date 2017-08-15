@@ -81,5 +81,5 @@ Adequate protection of the system is a balancing act, but once we get this right
 
 <hr style="max-width: 100px; margin: 0px; margin-top: 20px; margin-bottom: 5px;"/>
 
-<a name="fn1">1</a>: <b>E</b>lectro<b>m</b>agnetic <b>F</b>ield
+<a name="fn1">1</a>: <b>E</b>lectro<b>m</b>agnetic <b>F</b>ield<br/>
 <a name="fn2">2</a>: <b>M</b>etal <b>O</b>xidec <b>V</b>aristor
