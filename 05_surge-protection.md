@@ -13,10 +13,19 @@ The greatest risk to the system comes from (near) lightning strikes. These are d
 Lightning strikes damage equipment mainly due to two reasons:
 
   * **Currents**. When a strike hits electrical currents occur and can find a path across nearby electronics.
-  * **EMF**. A lightning strike will emit electromagnetic energy with frequencies up to 30MHz.
+  * **EMF**<sup>[1](#fn1)</sup>. A lightning strike will emit electromagnetic energy with frequencies up to 30MHz.
 
 ![img01](img/05/01/01.png)
 
+
+There are three potential ways that lightning surges can reach our system and do damage:
+
+  * **Through the comms lines**.
+  * **Through the mains connection**.
+  * **Direct EMF influence** on one or more modules.
+
+
+### Comms lines
 
  On two wire lines there are mainly two types of lightning strike impact:
 
@@ -41,6 +50,27 @@ We employ several mechanisms to protect against electrical surges. Together thes
 ![img03](img/05/03/03.png)
 
 
+### Mains connection
+
+All modules are powered by the controller, and the controller is powered by regular mains. Power surges via mains are likely, not just from lightning strikes, but also from other sources (e.g. vacuum cleaners, power tools, neon lights, mains voltage fluctuation, ...). Since we use a conventional power supply the mains transformer will bear the brunt of these surges. However, part of the destructive energy will reach the electyronics on the secondary side of the transformer. That's why we need protection on the primary side and on the secondary side.
+
+On the primary side we use the standard scheme of a fuse and a varistor (MOV<sup>[2](#fn2)</sup>). 
+
+![img04](img/05/04/04.png)
+
+
+A varistor has a huge drawback - it will suffer some damage every surge. In practice this means we need to change it every time the fuse blows. There is no way around it. Currently there is no other device than the metal oxide varistor when it comes to protecting mains lines. To make this process easier we will provide the varistor inside a pluggable module and provide plenty of replacement modules. This makes immediate repair much easier. The modules will be repairable as well. This should make the varistor loss much less painful.
+
+On the secondary side we'll use a network of TVS diodes and fuses per supply.
+
+![img05](img/05/05/05.png)
+
+
+### Direct EMF
+
+As said above, lightning strikes emit electromagnetic radiation. This will lead to induced currents in anything that conducts electricity. We already provide surge protection on the cabled connections. With respect to the modules themselves there are no electronic means to protect them from the EMF influence, because the printed circuit boards themselves become the "antenna" for the EMF. The only way to protect the modules is by shielding them, i.e. encasing each module in its own metal box. Whilst we can't encase all modules completey (e.g. cable inlets, breakouts for LEDs), shielding will go a long way towards protecting the electronics.
+
+
 ## Mechanical damage
 
 Mainly due to animals gnawing on the cables, kids playing and their football scoring a goal on the outside sensor etc. Electrically, this can create a short circuit on the comms line. We mitigate this by
@@ -52,3 +82,8 @@ Mainly due to animals gnawing on the cables, kids playing and their football sco
 ## In summa...
 
 Adequate protection of the system is a balancing act, but once we get this right it should help with a system that runs for a long time. We don't want to build-to-fail.
+
+<hr style="max-width: 100px; margin: 0px; margin-top: 20px; margin-bottom: 5px;"/>
+
+<a name="fn1">1</a>: <b>E</b>lectro<b>m</b>agnetic <b>F</b>ield
+<a name="fn2">2</a>: <b>M</b>etal <b>O</b>xidec <b>V</b>aristor
