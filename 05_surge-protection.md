@@ -59,7 +59,7 @@ On the primary side we use the standard scheme of a fuse and a varistor (MOV<sup
 ![img04](img/05/04/04.png)
 
 
-A varistor has a huge drawback - it will suffer some damage every surge. In practice this means we need to change it every time the fuse blows. There is no way around it. Currently there is no other device than the metal oxide varistor when it comes to protecting mains lines. To make this process easier we will provide the varistor inside a pluggable module and provide plenty of replacement modules. This makes immediate repair much easier. The modules will be repairable as well. This should make the varistor loss much less painful.
+A varistor has a huge drawback - it will suffer some damage with every surge. In practice this means we need to change it every time the fuse blows. There is no way around it. Currently there is no other device than the metal oxide varistor when it comes to protecting mains lines. To make this process easier we will provide the varistor inside a pluggable module and provide plenty of replacement modules. This makes immediate repair much easier. The modules will be repairable as well. This should make the varistor loss much less painful.
 
 
 ### Direct EMF
