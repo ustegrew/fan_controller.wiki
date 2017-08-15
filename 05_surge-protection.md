@@ -54,16 +54,12 @@ We employ several mechanisms to protect against electrical surges. Together thes
 
 All modules are powered by the controller, and the controller is powered by regular mains. Power surges via mains are likely, not just from lightning strikes, but also from other sources (e.g. vacuum cleaners, power tools, neon lights, mains voltage fluctuation, ...). Since we use a conventional power supply the mains transformer will bear the brunt of these surges. However, part of the destructive energy will reach the electyronics on the secondary side of the transformer. That's why we need protection on the primary side and on the secondary side.
 
-On the primary side we use the standard scheme of a fuse and a varistor (MOV<sup>[2](#fn2)</sup>). 
+On the primary side we use the standard scheme of a fuse and a varistor (MOV<sup>[2](#fn2)</sup>). On the secondary side we'll use a network of TVS diodes and fuses.
 
 ![img04](img/05/04/04.png)
 
 
 A varistor has a huge drawback - it will suffer some damage every surge. In practice this means we need to change it every time the fuse blows. There is no way around it. Currently there is no other device than the metal oxide varistor when it comes to protecting mains lines. To make this process easier we will provide the varistor inside a pluggable module and provide plenty of replacement modules. This makes immediate repair much easier. The modules will be repairable as well. This should make the varistor loss much less painful.
-
-On the secondary side we'll use a network of TVS diodes and fuses per supply.
-
-![img05](img/05/05/05.png)
 
 
 ### Direct EMF

@@ -1,3 +1,2 @@
-The controller powers all all peripherals.
-
+All peripherals are powered from the controller.
 
