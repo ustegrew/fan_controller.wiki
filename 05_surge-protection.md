@@ -44,7 +44,7 @@ We employ several mechanisms to protect against electrical surges. Together thes
   * **TVS diodes**. A TVS diode is a fast reacting device which clamps the voltage across its terminals so the voltage doesn't exceed a given maximum level. We use TVS diodes on the circuit side and on the communication link side.
   * **Discharge tube arrestor**. This is a tube with spark gap(s) and filled with an inert gas. As long as the voltage across the spark gap is lower than a given trigger voltage the gas has a very high resistance. Once the voltage rises above the trigger level the gas ionizes and becomes a very good conductor. Gas discharge tubes can take huge surge currents. They aren't fast enough though; that's why we use them in combination with the TVS diodes.
   * **Fuse**. These are quick blow fuses which cut the communication line off when a surge happens. Whilst being called "Quick blow" they are actually the slowest devices. 
-  * **Transformer separation**. A passive defense. A transformer separates the electronics from the communication line galvanically and reduces common mode surges.
+  * **Transformer separation**. A passive defense. A transformer separates the electronics from the communication line galvanically and reduces<sup>[2](#fn2)</sup> common mode surges.
   * **Twisted pair wiring**. Another passive defense. Reduces the risk of differential surges.
 
 ![img03](img/05/03/03.png)
