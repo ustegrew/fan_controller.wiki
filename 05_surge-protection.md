@@ -44,7 +44,7 @@ We employ several mechanisms to protect against electrical surges. Together thes
   * **TVS diodes**. A TVS diode is a fast reacting device which clamps the voltage across its terminals so the voltage doesn't exceed a given maximum level. We use TVS diodes on the circuit side and on the communication link side.
   * **Discharge tube arrestor**. This is a tube with spark gap(s) and filled with an inert gas. As long as the voltage across the spark gap is lower than a given trigger voltage the gas has a very high resistance. Once the voltage rises above the trigger level the gas ionizes and becomes a very good conductor. Gas discharge tubes can take huge surge currents. They aren't fast enough though; that's why we use them in combination with the TVS diodes.
   * **Fuse**. These are quick blow fuses which cut the communication line off when a surge happens. Whilst being called "Quick blow" they are actually the slowest devices. 
-  * **Transformer separation**. A passive defense. A transformer separates the electronics from the communication line galvanically and reduces common mode surges. A transformer still has capacitive coupling from one side to the other. That's why it can only reduce common mode surges, not eliminate them.
+  * **Transformer separation**. A passive defense. A transformer separates the electronics from the communication line galvanically and reduces common mode surges.
   * **Twisted pair wiring**. Another passive defense. Reduces the risk of differential surges.
 
 ![img03](img/05/03/03.png)
@@ -54,7 +54,7 @@ We employ several mechanisms to protect against electrical surges. Together thes
 
 All modules are powered by the controller, and the controller is powered from a mains connection. Power surges via mains are likely, not just from lightning strikes, but also from other sources (e.g. vacuum cleaners, power tools, neon lights, mains voltage fluctuation, ...). Since we use a conventional power supply the mains transformer will bear the brunt of these surges. However, part of the destructive energy will reach the electronics on the secondary side of the transformer. That's why we need protection on the primary side and on the secondary side.
 
-On the primary (mains) side we use the standard scheme of a fuse and a varistor (MOV<sup>[2](#fn2)</sup>). On the secondary (controller) side we'll use a network of TVS diodes and fuses to protect against differential and common mode strikes.
+On the primary (mains) side we use the standard scheme of a fuse and a varistor (MOV<sup>[3](#fn3)</sup>). On the secondary (controller) side we'll use a network of TVS diodes and fuses to protect against differential and common mode strikes.
 
 ![img04](img/05/04/04.png)
 
@@ -87,6 +87,11 @@ Mainly due to animals gnawing on the cables, kids playing and their football sco
 Adequate protection of the system is a balancing act, but once we get this right it should help with a system that runs for a long time. We don't want to build-to-fail.
 
 <hr style="max-width: 100px; margin: 0px; margin-top: 20px; margin-bottom: 5px;"/>
+<ol>
+    <li><a name="fn1"/><b>E</b>lectro<b>m</b>agnetic <b>F</b>ield<br/></li>
+    <li><a name="fn2"/>A transformer still has capacitive coupling from one side to the other. That's why it can only reduce common mode surges, not eliminate them.</li>
+    <li><a name="fn3"/>: <b>M</b>etal <b>O</b>xidec <b>V</b>aristor</li>
+</ol>
 
-<a name="fn1">1</a>: <b>E</b>lectro<b>m</b>agnetic <b>F</b>ield<br/>
-<a name="fn2">2</a>: <b>M</b>etal <b>O</b>xidec <b>V</b>aristor
+
+
