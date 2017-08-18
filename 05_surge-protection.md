@@ -32,19 +32,19 @@ There are three potential ways that lightning surges can reach our system and do
   * **Differential** strikes. These are strikes where one wire experiences a higher impact than the other, leading to a voltage difference between both wires. This is the more dangerous form of surge.
   * **Common mode** strikes. These are strikes where both wires experience (nearly) the same impact, i.e. there's a relatively small voltage difference between the wires.
 
+As we are using twisted pair wiring our setup is likely to encounter common mode surges.
+
 ![img02](img/05/02/02.png)
 
-
-As we are using twisted pair wiring our setup is likely to encounter common mode surges.
 
 Our surge protection systems need to employ high frequency design and capability for large current spikes to protect circuits adequately from near strikes. It's unlikely that we can protect against direct strikes or even very near strikes of a few meters away.
 
 We employ several mechanisms to protect against electrical surges. Together these parts form a multilayered defense against surges. They don't all engage at the same time, though; some devices react faster than others:
 
   * **TVS diodes**. A TVS diode is a fast reacting device which clamps the voltage across its terminals so the voltage doesn't exceed a given maximum level. We use TVS diodes on the circuit side and on the communication link side.
-  * **Discharge tube arrestor**. This is a tube which contains an inert gas across a spark gap. As long as the voltage across the spark gap is lower than a given trigger voltage the gas has a very high resistance. Once the voltage rises above the trigger level the gas ionizes and becomes a very good conductor. Gas discharge tubes can take huge surge currents. They aren't fast enough though; that's why we use them in combination with the TVS diodes.
+  * **Discharge tube arrestor**. This is a tube with spark gap(s) and filled with an inert gas. As long as the voltage across the spark gap is lower than a given trigger voltage the gas has a very high resistance. Once the voltage rises above the trigger level the gas ionizes and becomes a very good conductor. Gas discharge tubes can take huge surge currents. They aren't fast enough though; that's why we use them in combination with the TVS diodes.
   * **Fuse**. These are quick blow fuses which cut the communication line off when a surge happens. Whilst being called "Quick blow" they are actually the slowest devices. 
-  * **Transformer separation**. A passive defense. A transformer separates the electronics from the communication line and blocks common mode surges.
+  * **Transformer separation**. A passive defense. A transformer separates the electronics from the communication line galvanically and reduces common mode surges. A transformer still has capacitive coupling from one side to the other. That's why it can only reduce common mode surges, not eliminate them.
   * **Twisted pair wiring**. Another passive defense. Reduces the risk of differential surges.
 
 ![img03](img/05/03/03.png)
@@ -52,7 +52,7 @@ We employ several mechanisms to protect against electrical surges. Together thes
 
 ### Mains connection
 
-All modules are powered by the controller, and the controller is powered by power from a mains connection. Power surges via mains are likely, not just from lightning strikes, but also from other sources (e.g. vacuum cleaners, power tools, neon lights, mains voltage fluctuation, ...). Since we use a conventional power supply the mains transformer will bear the brunt of these surges. However, part of the destructive energy will reach the electronics on the secondary side of the transformer. That's why we need protection on the primary side and on the secondary side.
+All modules are powered by the controller, and the controller is powered from a mains connection. Power surges via mains are likely, not just from lightning strikes, but also from other sources (e.g. vacuum cleaners, power tools, neon lights, mains voltage fluctuation, ...). Since we use a conventional power supply the mains transformer will bear the brunt of these surges. However, part of the destructive energy will reach the electronics on the secondary side of the transformer. That's why we need protection on the primary side and on the secondary side.
 
 On the primary (mains) side we use the standard scheme of a fuse and a varistor (MOV<sup>[2](#fn2)</sup>). On the secondary (controller) side we'll use a network of TVS diodes and fuses to protect against differential and common mode strikes.
 
@@ -64,7 +64,7 @@ A varistor has a huge drawback - it will suffer some damage with every surge. In
 
 ### Power transfer to peripherals
 
-Modules are powered using wireless power transfer (transformer). For each connection we'll protect both sides. Controller side will be protected against differential strikes, periphery side will be protected from common mode and differential strikes.
+Periphery modules are powered using AC power (50 kHz). We use transformer coupling to achieve galvanic separation. For each connection we'll protect both sides. Controller side will be protected against differential strikes, periphery side will be protected from common mode and differential strikes.
 
 ![img04](img/05/05/05.png)
 
