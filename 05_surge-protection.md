@@ -64,8 +64,9 @@ A varistor has a huge drawback - it will suffer some damage with every surge. In
 
 ### Power transfer to peripherals
 
-Modules are powered using wireless power transfer (induction plates). For each connection we'll protect both sides. Controller (primary) side will be protected against differential strikes, periphery (secondary) side will be protected from common mode and differential strikes.
+Modules are powered using wireless power transfer (transformer). For each connection we'll protect both sides. Controller side will be protected against differential strikes, periphery side will be protected from common mode and differential strikes.
 
+![img04](img/05/05/05.png)
 
 
 ### Direct EMF
