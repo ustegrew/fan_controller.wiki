@@ -90,7 +90,7 @@ Adequate protection of the system is a balancing act, but once we get this right
 <ol>
     <li><a name="fn1"/><b>E</b>lectro<b>m</b>agnetic <b>F</b>ield<br/></li>
     <li><a name="fn2"/>A transformer still has capacitive coupling from one side to the other. That's why it can only reduce common mode surges, not eliminate them.</li>
-    <li><a name="fn3"/><b>M</b>etal <b>O</b>xidec <b>V</b>aristor</li>
+    <li><a name="fn3"/><b>M</b>etal <b>O</b>xide <b>V</b>aristor</li>
 </ol>
 
 
