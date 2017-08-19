@@ -34,6 +34,11 @@ Using switched tones makes it possible to send signals across transformer separa
 Protection measures are explained [here](https://github.com/ustegrew/fan_controller/wiki/05_surge-protection).
 
 
+# I2C architecture
+
+This system has got one controller and several peripherals. Various communication architectures cater for this scenario. We choose the I2C architecture because it works with a simple setup (a single bus for multiple stakeholders) and is widely used with Arduino libraries available to support it.
+
+
 # Switched tone signalling
 
 Switching a carrier on and off produces a wide spectrum with large side bands around the carrier frequency. Each side band contains multiple lobes which makes it look like a comb facing upwards. It turns out that the lobes are spaced apart by the switching frequency. In the image below we switch a 25kHz carrier on and off 260 times per second. As a result, there's a lobe every 260 Hz.
@@ -57,12 +62,6 @@ For each channel we'll be using a bandpass with a passband of 4 kHz, i.e. 2 kHz 
 
 
 A bandpass with 4kHz passband should cater for a maximum switching frequency of 1.5 kHz. However, to make communication reliable we set the switching frequency to two and a half times less than the width of side band, i.e. 2kHz / 2.5 which is 800Hz. Since we transmit very little data from/to sensors and heating valve we don't need high speed data transfer; 800 Baud should be more than enough for this application. 
-
-
-# I2C architecture
-
-This system has got one controller and several peripherals. Various communication architectures cater for this scenario. We choose the I2C architecture because it works with a simple setup (a single bus for multiple stakeholders) and is widely used with Arduino libraries available to support it.
-
 
 
 
