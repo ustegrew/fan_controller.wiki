@@ -51,14 +51,9 @@ The filter needs to capture the lobe at the center (the carrier frequency) plus 
 ![img08](img/04/08/08.png)
 
 
-For each channel we'll be using a bandpass with a passband of 4 kHz, i.e. 2 kHz to the right and left of the carrier. After the bandpass we have a signal with a usable spectrum.
+For each channel we'll be using a bandpass with a passband of 4 kHz, i.e. 2 kHz to the right and left of the carrier. After the bandpass we have a signal with a usable spectrum. Post detector, the filtered signal bursts yield usable logic levels.
 
-![img09](img/04/09/spectrum.jpg)
-
-
-Post detector, the filtered signal bursts still yield usable logic levels.
-
-![img10](img/04/10/signal.jpg)
+![img09](img/04/09/09.png)
 
 
 A bandpass with 4kHz passband should cater for a maximum switching frequency of 1.5 kHz. However, to make communication reliable we set the switching frequency to two and a half times less than the width of side band, i.e. 2kHz / 2.5 which is 800Hz. Since we transmit very little data from/to sensors and heating valve we don't need high speed data transfer; 800 Baud should be more than enough for this application. 
